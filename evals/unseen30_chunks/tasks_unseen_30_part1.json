@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "description": "Unseen 30-task evaluation chunk 1 of 6.",
+  "tasks": [
+    {
+      "id": "unseen_ode_duffing_oscillator",
+      "category": "ode",
+      "difficulty": "medium",
+      "prompt": "Simulate a Duffing oscillator x'' + 0.25*x' - x + x^3 = 0.35*cos(1.2*t) with initial state x=0.1, x'=0, over 0 to 60 seconds. Plot displacement versus time and print the maximum absolute displacement after t=20."
+    },
+    {
+      "id": "unseen_ode_coupled_tanks",
+      "category": "ode",
+      "difficulty": "medium",
+      "prompt": "Simulate two connected water tanks with levels h1 and h2. Use dh1/dt = -0.6*sqrt(max(h1,0)) + 0.25*sqrt(max(h2,0)) + 0.8, dh2/dt = 0.6*sqrt(max(h1,0)) - 0.4*sqrt(max(h2,0)), initial levels h1=1.5 and h2=0.5, over 0 to 25. Plot both levels and print final h1 and h2."
+    },
+    {
+      "id": "unseen_ode_chemostat_substrate",
+      "category": "ode",
+      "difficulty": "medium",
+      "prompt": "Simulate a chemostat model with substrate S and biomass X: dS/dt = D*(Sin-S) - mu_max*S/(Ks+S)*X/Y, dX/dt = (mu_max*S/(Ks+S)-D)*X. Use D=0.35, Sin=10, mu_max=1.1, Ks=0.7, Y=0.5, initial S=8 and X=0.2, over 0 to 30. Plot S and X and print their final values."
+    },
+    {
+      "id": "unseen_ode_bouncing_ball_events_manual",
+      "category": "ode",
+      "difficulty": "hard",
+      "prompt": "Simulate a bouncing ball without using event functions. Use gravity 9.81, coefficient of restitution 0.78, initial height 10 and velocity 0, time step 0.005, final time 8 seconds. When height becomes negative, reflect velocity and damp it. Plot height versus time and print the number of bounces."
+    },
+    {
+      "id": "unseen_pde_advection_upwind",
+      "category": "pde_discretized",
+      "difficulty": "hard",
+      "prompt": "Solve the 1D linear advection equation u_t + c*u_x = 0 using an upwind finite difference method on x in [0,1] with 101 grid points, c=1, CFL=0.8, periodic boundary conditions, and initial condition exp(-200*(x-0.3).^2). Run until t=0.6. Plot initial and final profiles and print the final mass integral."
+    }
+  ]
+}

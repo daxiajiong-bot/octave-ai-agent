@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "description": "Thesis 40-task evaluation chunk 4/8.",
+  "tasks": [
+    {
+      "id": "linear_least_squares",
+      "category": "linear_algebra",
+      "difficulty": "easy",
+      "prompt": "Generate noisy data from y = 2.5*x - 1.0 for x from 0 to 10, fit a linear least squares model, plot data and fitted line, and print estimated slope and intercept."
+    },
+    {
+      "id": "linear_eigen_modes",
+      "category": "linear_algebra",
+      "difficulty": "medium",
+      "prompt": "Create a 4-by-4 mass-spring stiffness matrix for a chain with fixed ends, compute eigenvalues and eigenvectors, print natural frequencies, and plot the first two mode shapes."
+    },
+    {
+      "id": "linear_pca_2d",
+      "category": "linear_algebra",
+      "difficulty": "medium",
+      "prompt": "Generate 2D correlated Gaussian-like data using randn and a covariance transform, compute PCA from the covariance matrix, plot the point cloud and principal directions, and print explained variance ratios."
+    },
+    {
+      "id": "numerical_integration_simpson",
+      "category": "numerical_methods",
+      "difficulty": "easy",
+      "prompt": "Numerically integrate sin(x) from 0 to pi using Simpson's rule with 100 intervals. Print the estimate, exact value, and absolute error, and plot the sampled function."
+    },
+    {
+      "id": "numerical_root_bisection",
+      "category": "numerical_methods",
+      "difficulty": "easy",
+      "prompt": "Find the root of cos(x) - x on [0,1] using the bisection method. Print each iteration count and final root estimate, and plot the function with the root marked."
+    }
+  ]
+}

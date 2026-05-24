@@ -1,0 +1,89 @@
+{
+  "tasks": [
+    {
+      "id": "raghit40_control_observer_convergence",
+      "title": "Luenberger observer convergence",
+      "difficulty": "hard",
+      "category": "control",
+      "prompt": "为二阶离散系统设计简单观测器，仿真真实状态和估计状态误差收敛。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "control",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_control_lqr_riccati_iteration",
+      "title": "Riccati iteration LQR",
+      "difficulty": "hard",
+      "category": "control",
+      "prompt": "用离散Riccati迭代求LQR反馈增益，仿真闭环状态收敛。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "control",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_mc_pi_confidence",
+      "title": "Monte Carlo pi confidence interval",
+      "difficulty": "easy",
+      "category": "monte_carlo",
+      "prompt": "用蒙特卡洛估计圆周率，并给出简单置信区间和收敛曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "monte_carlo",
+        "easy",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_mc_option_delta_fd",
+      "title": "Option delta finite difference MC",
+      "difficulty": "hard",
+      "category": "monte_carlo",
+      "prompt": "用蒙特卡洛和有限差分估计欧式看涨期权价格Delta，输出价格和Delta。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "monte_carlo",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_mc_correlated_normals",
+      "title": "Correlated normals probability",
+      "difficulty": "medium",
+      "category": "monte_carlo",
+      "prompt": "生成相关二维正态样本，估计P(X+Y>2)，并绘制散点图。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "monte_carlo",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    }
+  ]
+}

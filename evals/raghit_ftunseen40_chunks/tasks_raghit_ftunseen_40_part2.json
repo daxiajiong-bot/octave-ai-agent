@@ -1,0 +1,89 @@
+{
+  "tasks": [
+    {
+      "id": "raghit40_pde_advection_upwind",
+      "title": "Advection equation upwind",
+      "difficulty": "medium",
+      "category": "pde",
+      "prompt": "用迎风格式求解一维线性对流方程，初值为高斯脉冲，绘制初末状态对比。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "pde",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_pde_burgers_viscous",
+      "title": "Viscous Burgers equation",
+      "difficulty": "hard",
+      "category": "pde",
+      "prompt": "用有限差分模拟带粘性的Burgers方程，绘制速度剖面随时间演化。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "pde",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_pde_diffusion_reaction",
+      "title": "Reaction diffusion logistic",
+      "difficulty": "hard",
+      "category": "pde",
+      "prompt": "求解一维反应扩散Logistic模型，绘制初始和最终空间分布，并输出平均浓度。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "pde",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_stochastic_ou_ensemble",
+      "title": "OU process ensemble",
+      "difficulty": "medium",
+      "category": "stochastic",
+      "prompt": "模拟100条Ornstein-Uhlenbeck随机过程路径，绘制若干样本路径和均值曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "stochastic",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_stochastic_poisson_arrivals",
+      "title": "Poisson arrival simulation",
+      "difficulty": "easy",
+      "category": "stochastic",
+      "prompt": "模拟泊松到达过程，绘制累计到达数随时间变化，并输出最终到达次数。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "stochastic",
+        "easy",
+        "raghit",
+        "ft_unseen"
+      ]
+    }
+  ]
+}

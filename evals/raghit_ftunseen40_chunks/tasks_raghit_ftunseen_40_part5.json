@@ -1,0 +1,89 @@
+{
+  "tasks": [
+    {
+      "id": "raghit40_num_trapezoid_convergence",
+      "title": "Trapezoid rule convergence",
+      "difficulty": "easy",
+      "category": "numerical_methods",
+      "prompt": "用复化梯形公式计算exp(-x^2)在[0,2]上的积分，绘制误差随网格数变化。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "numerical_methods",
+        "easy",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_num_bisection_root",
+      "title": "Bisection root finder",
+      "difficulty": "easy",
+      "category": "numerical_methods",
+      "prompt": "用二分法求cos(x)-x=0的根，输出迭代次数和误差，并绘制函数曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "numerical_methods",
+        "easy",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_num_newton_system",
+      "title": "Newton method for nonlinear system",
+      "difficulty": "medium",
+      "category": "numerical_methods",
+      "prompt": "用牛顿法求解两个非线性方程组成的系统，并输出收敛过程残差。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "numerical_methods",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_num_chebyshev_approx",
+      "title": "Polynomial approximation of cosine",
+      "difficulty": "medium",
+      "category": "numerical_methods",
+      "prompt": "在[-1,1]上用五次多项式拟合cos(3x)，绘制真实曲线、近似曲线和误差。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "numerical_methods",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_opt_gradient_descent_quadratic",
+      "title": "Gradient descent quadratic",
+      "difficulty": "easy",
+      "category": "optimization",
+      "prompt": "用梯度下降最小化二元二次函数，绘制目标函数值下降曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "optimization",
+        "easy",
+        "raghit",
+        "ft_unseen"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "tasks": [
+    {
+      "id": "raghit40_mc_importance_tail",
+      "title": "Importance sampling tail probability",
+      "difficulty": "hard",
+      "category": "monte_carlo",
+      "prompt": "用重要性采样估计标准正态P(X>4)，并和直接蒙特卡洛进行比较。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "monte_carlo",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_matrix_markov_absorption",
+      "title": "Absorbing Markov chain",
+      "difficulty": "medium",
+      "category": "matrix_model",
+      "prompt": "分析含吸收态的马尔可夫链，计算从各初始状态到吸收态的期望步数。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "matrix_model",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_matrix_population_stage",
+      "title": "Stage structured population",
+      "difficulty": "medium",
+      "category": "matrix_model",
+      "prompt": "用阶段结构矩阵模型预测种群30期变化，绘制总数量和阶段比例。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "matrix_model",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_matrix_metapopulation",
+      "title": "Metapopulation migration model",
+      "difficulty": "hard",
+      "category": "matrix_model",
+      "prompt": "构建三斑块迁移增长矩阵，模拟50期斑块数量变化并输出长期比例。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "matrix_model",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_matrix_input_output_price",
+      "title": "Input-output price model",
+      "difficulty": "medium",
+      "category": "matrix_model",
+      "prompt": "用投入产出价格模型求部门均衡价格，并分析工资率变化对价格的影响。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "matrix_model",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    }
+  ]
+}

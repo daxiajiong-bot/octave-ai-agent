@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "description": "Unseen 30-task evaluation chunk 3 of 6.",
+  "tasks": [
+    {
+      "id": "unseen_stochastic_coupon_collector",
+      "category": "stochastic",
+      "difficulty": "easy",
+      "prompt": "Run 1000 Monte Carlo trials of the coupon collector problem for 20 coupon types. In each trial sample uniformly until all types appear. Plot a histogram of collection times and print the mean collection time."
+    },
+    {
+      "id": "unseen_stochastic_percolation_grid",
+      "category": "stochastic",
+      "difficulty": "hard",
+      "prompt": "Estimate site percolation probability on a 30 by 30 grid for occupation probability p=0.58 using 200 Monte Carlo trials. A trial succeeds if an occupied path connects the top row to the bottom row using four-neighbor connectivity. Print the estimated probability and display one sampled grid."
+    },
+    {
+      "id": "unseen_signal_am_modulation_spectrum",
+      "category": "signal",
+      "difficulty": "medium",
+      "prompt": "Generate an amplitude modulated signal s(t) = (1 + 0.6*cos(2*pi*5*t))*cos(2*pi*60*t) sampled at 1000 Hz for 2 seconds. Plot the time signal and its single-sided magnitude spectrum, and print the three largest frequency peak locations."
+    },
+    {
+      "id": "unseen_signal_cross_correlation_delay",
+      "category": "signal",
+      "difficulty": "medium",
+      "prompt": "Create a Gaussian pulse sampled at 500 Hz for 2 seconds, create a delayed noisy copy with delay 0.12 seconds, estimate the delay using cross-correlation implemented with conv or direct correlation, plot both signals, and print the estimated delay."
+    },
+    {
+      "id": "unseen_signal_iir_filter_response",
+      "category": "signal",
+      "difficulty": "medium",
+      "prompt": "Implement a first-order IIR low-pass filter y[n] = alpha*x[n] + (1-alpha)*y[n-1] with alpha=0.08. Apply it to a signal containing 3 Hz and 80 Hz sinusoids sampled at 1000 Hz for 2 seconds. Plot original and filtered signals for the first 0.5 seconds and print the RMS before and after filtering."
+    }
+  ]
+}

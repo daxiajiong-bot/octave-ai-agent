@@ -1,0 +1,684 @@
+{
+  "tasks": [
+    {
+      "id": "raghit40_ode_lorenz_projection",
+      "title": "Lorenz system projection",
+      "difficulty": "hard",
+      "category": "ode",
+      "prompt": "模拟Lorenz系统，绘制x-y相图和x随时间变化曲线，并输出最终状态。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "ode",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_ode_predator_prey_phase",
+      "title": "Predator prey phase portrait",
+      "difficulty": "medium",
+      "category": "ode",
+      "prompt": "求解捕食者-猎物模型，画出两个种群随时间变化和相平面轨迹。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "ode",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_ode_sir_peak_time",
+      "title": "SIR peak infection time",
+      "difficulty": "medium",
+      "category": "ode",
+      "prompt": "实现SIR传染病模型，计算感染人数峰值和出现时间，并画出S、I、R曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "ode",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_ode_projectile_drag",
+      "title": "Projectile with quadratic drag",
+      "difficulty": "medium",
+      "category": "ode",
+      "prompt": "模拟带二次空气阻力的抛体运动，绘制轨迹并输出最大高度和落地距离。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "ode",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_pde_heat_mixed_bc",
+      "title": "Heat equation mixed boundary",
+      "difficulty": "hard",
+      "category": "pde",
+      "prompt": "用显式差分求解一维热传导方程，左端固定温度，右端绝热，画出多个时刻的温度曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "pde",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_pde_advection_upwind",
+      "title": "Advection equation upwind",
+      "difficulty": "medium",
+      "category": "pde",
+      "prompt": "用迎风格式求解一维线性对流方程，初值为高斯脉冲，绘制初末状态对比。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "pde",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_pde_burgers_viscous",
+      "title": "Viscous Burgers equation",
+      "difficulty": "hard",
+      "category": "pde",
+      "prompt": "用有限差分模拟带粘性的Burgers方程，绘制速度剖面随时间演化。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "pde",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_pde_diffusion_reaction",
+      "title": "Reaction diffusion logistic",
+      "difficulty": "hard",
+      "category": "pde",
+      "prompt": "求解一维反应扩散Logistic模型，绘制初始和最终空间分布，并输出平均浓度。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "pde",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_stochastic_ou_ensemble",
+      "title": "OU process ensemble",
+      "difficulty": "medium",
+      "category": "stochastic",
+      "prompt": "模拟100条Ornstein-Uhlenbeck随机过程路径，绘制若干样本路径和均值曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "stochastic",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_stochastic_poisson_arrivals",
+      "title": "Poisson arrival simulation",
+      "difficulty": "easy",
+      "category": "stochastic",
+      "prompt": "模拟泊松到达过程，绘制累计到达数随时间变化，并输出最终到达次数。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "stochastic",
+        "easy",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_stochastic_random_walk_hitting",
+      "title": "Random walk hitting probability",
+      "difficulty": "medium",
+      "category": "stochastic",
+      "prompt": "用蒙特卡洛估计一维随机游走先到达+10而不是-10的概率，并画出10条路径。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "stochastic",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_stochastic_queue_mm1",
+      "title": "M/M/1 queue simulation",
+      "difficulty": "hard",
+      "category": "stochastic",
+      "prompt": "模拟M/M/1排队系统，计算平均等待时间和平均队长，并绘制队长随时间变化。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "stochastic",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_signal_filter_compare",
+      "title": "Moving average filter comparison",
+      "difficulty": "easy",
+      "category": "signal",
+      "prompt": "生成含噪正弦信号，分别使用5点和21点滑动平均滤波并绘图比较。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "signal",
+        "easy",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_signal_fft_peak_detection",
+      "title": "FFT peak detection",
+      "difficulty": "medium",
+      "category": "signal",
+      "prompt": "对两个正弦分量叠加的信号做FFT，找出幅值最大的两个频率并绘制频谱。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "signal",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_signal_iir_lowpass_response",
+      "title": "IIR lowpass response",
+      "difficulty": "medium",
+      "category": "signal",
+      "prompt": "设计一阶IIR低通滤波器，绘制单位阶跃响应和频率响应近似曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "signal",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_signal_autocorrelation_period",
+      "title": "Autocorrelation period estimate",
+      "difficulty": "medium",
+      "category": "signal",
+      "prompt": "利用自相关估计含噪周期信号的周期，并绘制自相关曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "signal",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_linear_power_iteration",
+      "title": "Power iteration dominant eigenvalue",
+      "difficulty": "easy",
+      "category": "linear_algebra",
+      "prompt": "用幂迭代求矩阵最大特征值近似，并和eig结果比较。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "linear_algebra",
+        "easy",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_linear_least_squares_poly",
+      "title": "Least squares polynomial fit",
+      "difficulty": "easy",
+      "category": "linear_algebra",
+      "prompt": "对带噪数据进行二次最小二乘拟合，绘制散点和拟合曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "linear_algebra",
+        "easy",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_linear_condition_number",
+      "title": "Condition number sensitivity",
+      "difficulty": "medium",
+      "category": "linear_algebra",
+      "prompt": "构造Hilbert矩阵，比较微小扰动前后线性方程组解的变化，并输出条件数。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "linear_algebra",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_linear_pca_2d_projection",
+      "title": "PCA 2D projection",
+      "difficulty": "medium",
+      "category": "linear_algebra",
+      "prompt": "生成三维相关数据，做PCA降到二维并绘制投影散点图。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "linear_algebra",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_num_trapezoid_convergence",
+      "title": "Trapezoid rule convergence",
+      "difficulty": "easy",
+      "category": "numerical_methods",
+      "prompt": "用复化梯形公式计算exp(-x^2)在[0,2]上的积分，绘制误差随网格数变化。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "numerical_methods",
+        "easy",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_num_bisection_root",
+      "title": "Bisection root finder",
+      "difficulty": "easy",
+      "category": "numerical_methods",
+      "prompt": "用二分法求cos(x)-x=0的根，输出迭代次数和误差，并绘制函数曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "numerical_methods",
+        "easy",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_num_newton_system",
+      "title": "Newton method for nonlinear system",
+      "difficulty": "medium",
+      "category": "numerical_methods",
+      "prompt": "用牛顿法求解两个非线性方程组成的系统，并输出收敛过程残差。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "numerical_methods",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_num_chebyshev_approx",
+      "title": "Polynomial approximation of cosine",
+      "difficulty": "medium",
+      "category": "numerical_methods",
+      "prompt": "在[-1,1]上用五次多项式拟合cos(3x)，绘制真实曲线、近似曲线和误差。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "numerical_methods",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_opt_gradient_descent_quadratic",
+      "title": "Gradient descent quadratic",
+      "difficulty": "easy",
+      "category": "optimization",
+      "prompt": "用梯度下降最小化二元二次函数，绘制目标函数值下降曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "optimization",
+        "easy",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_opt_penalty_constraint",
+      "title": "Penalty constrained optimization",
+      "difficulty": "medium",
+      "category": "optimization",
+      "prompt": "使用罚函数方法最小化(x-1)^2+(y-2)^2且满足x+y=1，绘制罚参数增大时的解。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "optimization",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_opt_grid_search_sine",
+      "title": "Grid search nonconvex function",
+      "difficulty": "medium",
+      "category": "optimization",
+      "prompt": "对一个非凸二维函数做网格搜索，找到最小点并绘制等高线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "optimization",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_opt_simulated_annealing_simple",
+      "title": "Simple simulated annealing",
+      "difficulty": "hard",
+      "category": "optimization",
+      "prompt": "用简化模拟退火寻找一维多峰函数的最小值，绘制搜索轨迹和函数曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "optimization",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_control_pid_first_order",
+      "title": "PID control first order plant",
+      "difficulty": "medium",
+      "category": "control",
+      "prompt": "对一阶对象进行离散PID控制仿真，绘制输出和控制量。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "control",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_control_root_locus_scan",
+      "title": "Closed-loop pole scan",
+      "difficulty": "medium",
+      "category": "control",
+      "prompt": "扫描比例增益K，计算二阶系统闭环极点实部变化，并绘制最大实部曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "control",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_control_observer_convergence",
+      "title": "Luenberger observer convergence",
+      "difficulty": "hard",
+      "category": "control",
+      "prompt": "为二阶离散系统设计简单观测器，仿真真实状态和估计状态误差收敛。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "control",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_control_lqr_riccati_iteration",
+      "title": "Riccati iteration LQR",
+      "difficulty": "hard",
+      "category": "control",
+      "prompt": "用离散Riccati迭代求LQR反馈增益，仿真闭环状态收敛。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "control",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_mc_pi_confidence",
+      "title": "Monte Carlo pi confidence interval",
+      "difficulty": "easy",
+      "category": "monte_carlo",
+      "prompt": "用蒙特卡洛估计圆周率，并给出简单置信区间和收敛曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "monte_carlo",
+        "easy",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_mc_option_delta_fd",
+      "title": "Option delta finite difference MC",
+      "difficulty": "hard",
+      "category": "monte_carlo",
+      "prompt": "用蒙特卡洛和有限差分估计欧式看涨期权价格Delta，输出价格和Delta。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "monte_carlo",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_mc_correlated_normals",
+      "title": "Correlated normals probability",
+      "difficulty": "medium",
+      "category": "monte_carlo",
+      "prompt": "生成相关二维正态样本，估计P(X+Y>2)，并绘制散点图。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "monte_carlo",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_mc_importance_tail",
+      "title": "Importance sampling tail probability",
+      "difficulty": "hard",
+      "category": "monte_carlo",
+      "prompt": "用重要性采样估计标准正态P(X>4)，并和直接蒙特卡洛进行比较。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "monte_carlo",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_matrix_markov_absorption",
+      "title": "Absorbing Markov chain",
+      "difficulty": "medium",
+      "category": "matrix_model",
+      "prompt": "分析含吸收态的马尔可夫链，计算从各初始状态到吸收态的期望步数。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "matrix_model",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_matrix_population_stage",
+      "title": "Stage structured population",
+      "difficulty": "medium",
+      "category": "matrix_model",
+      "prompt": "用阶段结构矩阵模型预测种群30期变化，绘制总数量和阶段比例。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "matrix_model",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_matrix_metapopulation",
+      "title": "Metapopulation migration model",
+      "difficulty": "hard",
+      "category": "matrix_model",
+      "prompt": "构建三斑块迁移增长矩阵，模拟50期斑块数量变化并输出长期比例。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "matrix_model",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_matrix_input_output_price",
+      "title": "Input-output price model",
+      "difficulty": "medium",
+      "category": "matrix_model",
+      "prompt": "用投入产出价格模型求部门均衡价格，并分析工资率变化对价格的影响。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "matrix_model",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    }
+  ]
+}

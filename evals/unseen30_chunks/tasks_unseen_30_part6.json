@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "description": "Unseen 30-task evaluation chunk 6 of 6.",
+  "tasks": [
+    {
+      "id": "unseen_optimization_penalty_circle",
+      "category": "optimization",
+      "difficulty": "hard",
+      "prompt": "Minimize f(x,y)=(x-2)^2+(y+1)^2 subject to x^2+y^2<=1 using a quadratic penalty method and simple gradient descent. Plot the descent path in the x-y plane with the unit circle boundary and print the final x, y, and objective value."
+    },
+    {
+      "id": "unseen_control_root_locus_grid",
+      "category": "control",
+      "difficulty": "medium",
+      "prompt": "For the second-order closed-loop characteristic polynomial s^2 + 2*zeta*wn*s + wn^2 with wn=3, compute and plot pole locations for zeta values from 0.1 to 1.5. Print the damping ratio whose poles have real part closest to -2."
+    },
+    {
+      "id": "unseen_control_discrete_pid_tracking",
+      "category": "control",
+      "difficulty": "hard",
+      "prompt": "Simulate discrete PID control of a first-order plant y[k+1] = y[k] + dt*(-y[k] + u[k]) with dt=0.02 for 8 seconds. Use Kp=2, Ki=1.2, Kd=0.05, reference 1, actuator saturation between -2 and 2. Plot reference, output, and control signal, and print final tracking error."
+    },
+    {
+      "id": "unseen_matrix_leslie_population",
+      "category": "matrix_model",
+      "difficulty": "easy",
+      "prompt": "Simulate a Leslie population model with 4 age classes for 30 years. Use fertility row [0 1.2 1.6 0.4] and survival values [0.55 0.35 0.2], initial population [80; 40; 20; 10]. Plot total population over time and print the final age distribution."
+    },
+    {
+      "id": "unseen_matrix_absorbing_markov",
+      "category": "matrix_model",
+      "difficulty": "medium",
+      "prompt": "Analyze an absorbing Markov chain with transition matrix P = [0.7 0.2 0.1 0; 0.1 0.6 0.2 0.1; 0 0 1 0; 0 0 0 1]. Treat states 3 and 4 as absorbing. Compute absorption probabilities from states 1 and 2 using the fundamental matrix, and print the expected absorption times."
+    }
+  ]
+}

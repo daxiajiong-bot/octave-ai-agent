@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "description": "Unseen 30-task evaluation chunk 2 of 6.",
+  "tasks": [
+    {
+      "id": "unseen_pde_fisher_kpp",
+      "category": "pde_discretized",
+      "difficulty": "hard",
+      "prompt": "Simulate the 1D Fisher-KPP reaction diffusion equation u_t = 0.002*u_xx + u*(1-u) on x in [0,1] with 81 grid points, zero-flux boundary conditions, initial condition 0.1*exp(-100*(x-0.25).^2), explicit time stepping to t=2. Plot the final profile and print the final spatial mean."
+    },
+    {
+      "id": "unseen_pde_laplace_gauss_seidel",
+      "category": "pde_discretized",
+      "difficulty": "hard",
+      "prompt": "Solve the 2D Laplace equation on a square grid using Gauss-Seidel iteration with 41 by 41 points. Set boundary values u=1 on the top edge, u=0 on the other three edges, run 800 iterations, plot the final surface, and print the center value."
+    },
+    {
+      "id": "unseen_pde_burgers_viscous",
+      "category": "pde_discretized",
+      "difficulty": "hard",
+      "prompt": "Solve the 1D viscous Burgers equation u_t + u*u_x = nu*u_xx using an explicit finite difference method on x in [0,1] with 101 grid points, nu=0.01, periodic boundary conditions, initial condition sin(2*pi*x), and final time 0.2. Plot initial and final profiles and print max(abs(u)) at the final time."
+    },
+    {
+      "id": "unseen_stochastic_ornstein_uhlenbeck",
+      "category": "stochastic",
+      "difficulty": "medium",
+      "prompt": "Simulate 100 Ornstein-Uhlenbeck paths with theta=1.5, mu=0.8, sigma=0.3, x0=0, dt=0.01, and final time 5 using Euler-Maruyama. Plot five sample paths and print the ensemble mean and variance at the final time."
+    },
+    {
+      "id": "unseen_stochastic_birth_death",
+      "category": "stochastic",
+      "difficulty": "medium",
+      "prompt": "Simulate a continuous-time birth-death process with birth rate lambda*n and death rate mu*n, lambda=0.8, mu=0.5, initial population 20, final time 10, using Gillespie simulation. Plot population versus time and print the final population."
+    }
+  ]
+}

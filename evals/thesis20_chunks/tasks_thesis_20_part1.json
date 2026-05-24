@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "id": "ode_mass_spring_damper",
+      "category": "ode",
+      "difficulty": "easy",
+      "prompt": "Simulate a damped mass-spring system with mass 1 kg, damping 0.2, spring constant 4, initial displacement 1, initial velocity 0, over 0 to 20 seconds. Plot displacement versus time and print the final displacement."
+    },
+    {
+      "id": "ode_lotka_volterra",
+      "category": "ode",
+      "difficulty": "medium",
+      "prompt": "Simulate a Lotka-Volterra predator-prey model with alpha 1.1, beta 0.4, delta 0.1, gamma 0.4, initial prey 10 and predator 5, over 0 to 30. Plot both populations and print their final values."
+    },
+    {
+      "id": "ode_sir_epidemic",
+      "category": "ode",
+      "difficulty": "medium",
+      "prompt": "Simulate an SIR epidemic model for population 1000, beta 0.3, gamma 0.08, initial infected 5, recovered 0, for 160 days. Plot S, I, and R and print the peak infected count."
+    },
+    {
+      "id": "ode_rc_circuit",
+      "category": "ode",
+      "difficulty": "easy",
+      "prompt": "Simulate the step response of an RC circuit with R 1000 ohm, C 1e-6 F, input voltage 5 V, over 0 to 0.01 seconds. Plot capacitor voltage and print the voltage at the final time."
+    },
+    {
+      "id": "ode_pendulum_small_angle",
+      "category": "ode",
+      "difficulty": "easy",
+      "prompt": "Simulate a small-angle pendulum with length 1 m, gravity 9.81, initial angle 0.2 rad, initial angular velocity 0, for 10 seconds. Plot angle versus time and print the estimated period from zero crossings if possible."
+    }
+  ]
+}

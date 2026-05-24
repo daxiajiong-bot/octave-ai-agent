@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "description": "Thesis 40-task evaluation chunk 8/8.",
+  "tasks": [
+    {
+      "id": "control_state_space_step",
+      "category": "control",
+      "difficulty": "medium",
+      "prompt": "Simulate the unit step response of the continuous state-space system xdot = A*x + B*u, y = C*x with A=[0 1; -2 -0.5], B=[0;1], C=[1 0], using explicit Euler from 0 to 20 seconds. Plot output y and print final output and peak output."
+    },
+    {
+      "id": "pde_wave_equation_1d",
+      "category": "pde_discretized",
+      "difficulty": "hard",
+      "prompt": "Solve the 1D wave equation u_tt = c^2 u_xx on x in [0,1] with fixed zero boundaries, c=1, initial displacement sin(pi*x), zero initial velocity, using an explicit finite difference method with stable CFL. Plot final displacement and print maximum absolute displacement."
+    },
+    {
+      "id": "pde_poisson_2d",
+      "category": "pde_discretized",
+      "difficulty": "hard",
+      "prompt": "Solve the 2D Poisson equation -Laplace(u)=1 on the unit square with zero boundary conditions using Jacobi iteration on a 31 by 31 grid. Display the solution with imagesc and print the center value and final update norm."
+    },
+    {
+      "id": "signal_chirp_spectrogram",
+      "category": "signal",
+      "difficulty": "hard",
+      "prompt": "Generate a chirp signal whose frequency increases from 5 Hz to 40 Hz over 2 seconds sampled at 200 Hz. Compute a simple short-time Fourier spectrogram without optional packages, plot it with imagesc, and print the dominant frequency near the final frame."
+    },
+    {
+      "id": "optimization_rosenbrock_nelder_mead",
+      "category": "optimization",
+      "difficulty": "hard",
+      "prompt": "Minimize the Rosenbrock function f(x,y)=(1-x)^2+100*(y-x^2)^2 from initial point [-1.2; 1] using Octave fminsearch or a Nelder-Mead method. Plot a contour of the objective with the final point and print final x, y, and objective value."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "tasks": [
+    {
+      "id": "ode_mass_spring_damper",
+      "category": "ode",
+      "difficulty": "easy",
+      "prompt": "Simulate a damped mass-spring system with mass 1 kg, damping 0.2, spring constant 4, initial displacement 1, initial velocity 0, over 0 to 20 seconds. Plot displacement versus time and print the final displacement."
+    },
+    {
+      "id": "ode_lotka_volterra",
+      "category": "ode",
+      "difficulty": "medium",
+      "prompt": "Simulate a Lotka-Volterra predator-prey model with alpha 1.1, beta 0.4, delta 0.1, gamma 0.4, initial prey 10 and predator 5, over 0 to 30. Plot both populations and print their final values."
+    },
+    {
+      "id": "ode_sir_epidemic",
+      "category": "ode",
+      "difficulty": "medium",
+      "prompt": "Simulate an SIR epidemic model for population 1000, beta 0.3, gamma 0.08, initial infected 5, recovered 0, for 160 days. Plot S, I, and R and print the peak infected count."
+    },
+    {
+      "id": "ode_rc_circuit",
+      "category": "ode",
+      "difficulty": "easy",
+      "prompt": "Simulate the step response of an RC circuit with R 1000 ohm, C 1e-6 F, input voltage 5 V, over 0 to 0.01 seconds. Plot capacitor voltage and print the voltage at the final time."
+    },
+    {
+      "id": "ode_pendulum_small_angle",
+      "category": "ode",
+      "difficulty": "easy",
+      "prompt": "Simulate a small-angle pendulum with length 1 m, gravity 9.81, initial angle 0.2 rad, initial angular velocity 0, for 10 seconds. Plot angle versus time and print the estimated period from zero crossings if possible."
+    },
+    {
+      "id": "ode_driven_oscillator",
+      "category": "ode",
+      "difficulty": "medium",
+      "prompt": "Simulate a forced damped oscillator with m 1, c 0.3, k 2, forcing amplitude 1.5 and frequency 1.2 rad/s, initial state zero, over 0 to 40 seconds. Plot displacement and print maximum absolute displacement."
+    },
+    {
+      "id": "ode_heat_equation_1d",
+      "category": "pde_discretized",
+      "difficulty": "hard",
+      "prompt": "Solve a 1D heat equation using an explicit finite difference method on x in [0,1] with 41 grid points, alpha 0.01, zero boundary conditions, initial condition sin(pi*x), for t up to 0.2. Plot the final temperature profile and print the maximum final temperature."
+    },
+    {
+      "id": "monte_carlo_pi",
+      "category": "stochastic",
+      "difficulty": "easy",
+      "prompt": "Estimate pi using Monte Carlo sampling with 20000 random points in the unit square. Plot the sampled points colored by inside/outside the quarter circle and print the estimated pi value."
+    },
+    {
+      "id": "queue_mm1",
+      "category": "stochastic",
+      "difficulty": "medium",
+      "prompt": "Simulate an M/M/1 queue with arrival rate 0.8, service rate 1.2, and 1000 customers using exponential random variables generated from rand. Print mean waiting time and plot waiting time by customer index."
+    },
+    {
+      "id": "random_walk_2d",
+      "category": "stochastic",
+      "difficulty": "easy",
+      "prompt": "Simulate a 2D random walk with 1000 steps, each step moving one unit north, south, east, or west. Plot the path and print the final distance from the origin."
+    },
+    {
+      "id": "brownian_motion_ensemble",
+      "category": "stochastic",
+      "difficulty": "medium",
+      "prompt": "Simulate 50 one-dimensional Brownian motion paths with 500 time steps and dt 0.01. Plot a few paths and print the empirical variance at the final time."
+    },
+    {
+      "id": "signal_noisy_sine_fft",
+      "category": "signal",
+      "difficulty": "medium",
+      "prompt": "Generate a noisy signal containing sine waves at 5 Hz and 12 Hz sampled at 100 Hz for 2 seconds. Compute the FFT magnitude spectrum, plot time signal and spectrum, and print the two dominant frequencies."
+    },
+    {
+      "id": "signal_lowpass_fir",
+      "category": "signal",
+      "difficulty": "hard",
+      "prompt": "Create a synthetic signal with 3 Hz and 30 Hz components sampled at 200 Hz. Build a simple low-pass FIR filter using a windowed sinc implementation without optional packages, apply it, plot before and after, and print signal energy before and after filtering."
+    },
+    {
+      "id": "linear_least_squares",
+      "category": "linear_algebra",
+      "difficulty": "easy",
+      "prompt": "Generate noisy data from y = 2.5*x - 1.0 for x from 0 to 10, fit a linear least squares model, plot data and fitted line, and print estimated slope and intercept."
+    },
+    {
+      "id": "linear_eigen_modes",
+      "category": "linear_algebra",
+      "difficulty": "medium",
+      "prompt": "Create a 4-by-4 mass-spring stiffness matrix for a chain with fixed ends, compute eigenvalues and eigenvectors, print natural frequencies, and plot the first two mode shapes."
+    },
+    {
+      "id": "numerical_newton_system",
+      "category": "numerical_methods",
+      "difficulty": "hard",
+      "prompt": "Solve the nonlinear system x^2 + y^2 = 4 and exp(x) + y = 1 using Newton's method from initial guess [-1; 1]. Print iterations and final residual norm."
+    },
+    {
+      "id": "optimization_gradient_descent",
+      "category": "optimization",
+      "difficulty": "medium",
+      "prompt": "Minimize f(x,y) = (x-2)^2 + 3*(y+1)^2 using gradient descent from [5; 5]. Plot objective value versus iteration and print final point and objective value."
+    },
+    {
+      "id": "control_pid_first_order",
+      "category": "control",
+      "difficulty": "medium",
+      "prompt": "Simulate PID control of a first-order plant dx/dt = (-x + u)/2 tracking a unit step for 20 seconds with gains Kp 2, Ki 0.5, Kd 0.1. Plot output and control input and print final tracking error."
+    },
+    {
+      "id": "control_discrete_kalman",
+      "category": "control",
+      "difficulty": "hard",
+      "prompt": "Simulate a scalar discrete Kalman filter estimating a constant velocity position model for 100 steps with noisy position measurements. Plot true position, measurement, and estimate, and print final estimation error."
+    },
+    {
+      "id": "image_diffusion_grid",
+      "category": "pde_discretized",
+      "difficulty": "hard",
+      "prompt": "Simulate diffusion on a 30 by 30 grid for 100 time steps with a hot spot at the center and zero boundary conditions using explicit finite differences. Display the final heat map and print total heat remaining."
+    }
+  ]
+}

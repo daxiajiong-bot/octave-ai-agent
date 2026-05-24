@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "description": "Thesis 40-task evaluation chunk 6/8.",
+  "tasks": [
+    {
+      "id": "finance_black_scholes_mc",
+      "category": "monte_carlo",
+      "difficulty": "medium",
+      "prompt": "Estimate a European call option price using Monte Carlo with S0 100, strike 105, risk-free rate 0.03, volatility 0.2, maturity 1 year, and 20000 paths. Print estimated price and standard error, and plot terminal price histogram."
+    },
+    {
+      "id": "mechanics_projectile_drag",
+      "category": "ode",
+      "difficulty": "hard",
+      "prompt": "Simulate 2D projectile motion with quadratic drag using ode45, mass 1 kg, drag coefficient 0.02, initial speed 50 m/s at 45 degrees. Stop or mask data after the projectile reaches ground level, plot trajectory, and print range estimate."
+    },
+    {
+      "id": "chemistry_reaction_kinetics",
+      "category": "ode",
+      "difficulty": "medium",
+      "prompt": "Simulate consecutive first-order reactions A -> B -> C with k1 0.8, k2 0.3, initial A 1, B 0, C 0, over 0 to 20. Plot concentrations and print maximum B concentration and when it occurs."
+    },
+    {
+      "id": "population_age_structured",
+      "category": "matrix_model",
+      "difficulty": "medium",
+      "prompt": "Simulate a Leslie matrix population model with three age classes for 30 years. Use fecundities [0 1.2 1.8] and survival [0.5 0.7]. Plot total population and age class populations and print long-run growth ratio."
+    },
+    {
+      "id": "image_diffusion_grid",
+      "category": "pde_discretized",
+      "difficulty": "hard",
+      "prompt": "Simulate diffusion on a 30 by 30 grid for 100 time steps with a hot spot at the center and zero boundary conditions using explicit finite differences. Display the final heat map and print total heat remaining."
+    }
+  ]
+}

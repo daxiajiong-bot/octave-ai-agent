@@ -1,0 +1,89 @@
+{
+  "tasks": [
+    {
+      "id": "raghit40_opt_penalty_constraint",
+      "title": "Penalty constrained optimization",
+      "difficulty": "medium",
+      "category": "optimization",
+      "prompt": "使用罚函数方法最小化(x-1)^2+(y-2)^2且满足x+y=1，绘制罚参数增大时的解。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "optimization",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_opt_grid_search_sine",
+      "title": "Grid search nonconvex function",
+      "difficulty": "medium",
+      "category": "optimization",
+      "prompt": "对一个非凸二维函数做网格搜索，找到最小点并绘制等高线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "optimization",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_opt_simulated_annealing_simple",
+      "title": "Simple simulated annealing",
+      "difficulty": "hard",
+      "category": "optimization",
+      "prompt": "用简化模拟退火寻找一维多峰函数的最小值，绘制搜索轨迹和函数曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "optimization",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_control_pid_first_order",
+      "title": "PID control first order plant",
+      "difficulty": "medium",
+      "category": "control",
+      "prompt": "对一阶对象进行离散PID控制仿真，绘制输出和控制量。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "control",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_control_root_locus_scan",
+      "title": "Closed-loop pole scan",
+      "difficulty": "medium",
+      "category": "control",
+      "prompt": "扫描比例增益K，计算二阶系统闭环极点实部变化，并绘制最大实部曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "control",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    }
+  ]
+}

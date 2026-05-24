@@ -1,0 +1,89 @@
+{
+  "tasks": [
+    {
+      "id": "raghit40_stochastic_random_walk_hitting",
+      "title": "Random walk hitting probability",
+      "difficulty": "medium",
+      "category": "stochastic",
+      "prompt": "用蒙特卡洛估计一维随机游走先到达+10而不是-10的概率，并画出10条路径。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "stochastic",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_stochastic_queue_mm1",
+      "title": "M/M/1 queue simulation",
+      "difficulty": "hard",
+      "category": "stochastic",
+      "prompt": "模拟M/M/1排队系统，计算平均等待时间和平均队长，并绘制队长随时间变化。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "stochastic",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_signal_filter_compare",
+      "title": "Moving average filter comparison",
+      "difficulty": "easy",
+      "category": "signal",
+      "prompt": "生成含噪正弦信号，分别使用5点和21点滑动平均滤波并绘图比较。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "signal",
+        "easy",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_signal_fft_peak_detection",
+      "title": "FFT peak detection",
+      "difficulty": "medium",
+      "category": "signal",
+      "prompt": "对两个正弦分量叠加的信号做FFT，找出幅值最大的两个频率并绘制频谱。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "signal",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_signal_iir_lowpass_response",
+      "title": "IIR lowpass response",
+      "difficulty": "medium",
+      "category": "signal",
+      "prompt": "设计一阶IIR低通滤波器，绘制单位阶跃响应和频率响应近似曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "signal",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "description": "Thesis 40-task evaluation chunk 3/8.",
+  "tasks": [
+    {
+      "id": "random_walk_2d",
+      "category": "stochastic",
+      "difficulty": "easy",
+      "prompt": "Simulate a 2D random walk with 1000 steps, each step moving one unit north, south, east, or west. Plot the path and print the final distance from the origin."
+    },
+    {
+      "id": "brownian_motion_ensemble",
+      "category": "stochastic",
+      "difficulty": "medium",
+      "prompt": "Simulate 50 one-dimensional Brownian motion paths with 500 time steps and dt 0.01. Plot a few paths and print the empirical variance at the final time."
+    },
+    {
+      "id": "signal_noisy_sine_fft",
+      "category": "signal",
+      "difficulty": "medium",
+      "prompt": "Generate a noisy signal containing sine waves at 5 Hz and 12 Hz sampled at 100 Hz for 2 seconds. Compute the FFT magnitude spectrum, plot time signal and spectrum, and print the two dominant frequencies."
+    },
+    {
+      "id": "signal_moving_average",
+      "category": "signal",
+      "difficulty": "easy",
+      "prompt": "Generate a noisy sine wave sampled at 200 points and smooth it with a moving average window of 9 samples using convolution. Plot original and smoothed signals and print the RMS noise reduction."
+    },
+    {
+      "id": "signal_lowpass_fir",
+      "category": "signal",
+      "difficulty": "hard",
+      "prompt": "Create a synthetic signal with 3 Hz and 30 Hz components sampled at 200 Hz. Build a simple low-pass FIR filter using a windowed sinc implementation without optional packages, apply it, plot before and after, and print signal energy before and after filtering."
+    }
+  ]
+}

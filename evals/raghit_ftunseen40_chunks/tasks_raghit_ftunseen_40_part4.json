@@ -1,0 +1,89 @@
+{
+  "tasks": [
+    {
+      "id": "raghit40_signal_autocorrelation_period",
+      "title": "Autocorrelation period estimate",
+      "difficulty": "medium",
+      "category": "signal",
+      "prompt": "利用自相关估计含噪周期信号的周期，并绘制自相关曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "signal",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_linear_power_iteration",
+      "title": "Power iteration dominant eigenvalue",
+      "difficulty": "easy",
+      "category": "linear_algebra",
+      "prompt": "用幂迭代求矩阵最大特征值近似，并和eig结果比较。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "linear_algebra",
+        "easy",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_linear_least_squares_poly",
+      "title": "Least squares polynomial fit",
+      "difficulty": "easy",
+      "category": "linear_algebra",
+      "prompt": "对带噪数据进行二次最小二乘拟合，绘制散点和拟合曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "linear_algebra",
+        "easy",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_linear_condition_number",
+      "title": "Condition number sensitivity",
+      "difficulty": "medium",
+      "category": "linear_algebra",
+      "prompt": "构造Hilbert矩阵，比较微小扰动前后线性方程组解的变化，并输出条件数。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "linear_algebra",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_linear_pca_2d_projection",
+      "title": "PCA 2D projection",
+      "difficulty": "medium",
+      "category": "linear_algebra",
+      "prompt": "生成三维相关数据，做PCA降到二维并绘制投影散点图。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "linear_algebra",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    }
+  ]
+}

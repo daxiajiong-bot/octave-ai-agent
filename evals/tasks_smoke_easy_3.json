@@ -1,0 +1,22 @@
+{
+  "tasks": [
+    {
+      "id": "ode_mass_spring_damper",
+      "category": "ode",
+      "difficulty": "easy",
+      "prompt": "Simulate a damped mass-spring system with mass 1 kg, damping 0.2 N*s/m, stiffness 1 N/m, initial displacement 1 m and velocity 0, over 0 to 20 seconds. Plot displacement versus time and print the final displacement."
+    },
+    {
+      "id": "ode_rc_circuit",
+      "category": "ode",
+      "difficulty": "easy",
+      "prompt": "Simulate the step response of an RC circuit with R 1000 ohm, C 1e-6 F, input voltage 5 V, initial capacitor voltage 0, from 0 to 0.01 seconds. Plot capacitor voltage and print the final voltage."
+    },
+    {
+      "id": "ode_pendulum_small_angle",
+      "category": "ode",
+      "difficulty": "easy",
+      "prompt": "Simulate a small-angle pendulum with length 1 m, gravity 9.81 m/s^2, initial angle 0.2 rad and zero angular velocity for 10 seconds. Plot angle versus time and print the estimated period."
+    }
+  ]
+}

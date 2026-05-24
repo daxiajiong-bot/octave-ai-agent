@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "description": "Thesis 40-task evaluation chunk 7/8.",
+  "tasks": [
+    {
+      "id": "monte_carlo_integral_exp",
+      "category": "monte_carlo",
+      "difficulty": "easy",
+      "prompt": "Estimate the integral of exp(-x^2) from 0 to 1 using Monte Carlo sampling with 30000 samples. Plot the running estimate convergence and print the final estimate and absolute error compared with quad if available."
+    },
+    {
+      "id": "numerical_rk4_logistic",
+      "category": "numerical_methods",
+      "difficulty": "easy",
+      "prompt": "Solve a logistic growth model dP/dt = r*P*(1-P/K) with r 0.8, K 100, initial P 5, from t=0 to 20 using a hand-written fourth-order Runge-Kutta method. Plot P versus time and print the final population."
+    },
+    {
+      "id": "ode_vanderpol",
+      "category": "ode",
+      "difficulty": "medium",
+      "prompt": "Simulate a Van der Pol oscillator with mu 2, initial state [2; 0], over 0 to 30 using ode45. Plot displacement and velocity versus time and print the maximum absolute displacement."
+    },
+    {
+      "id": "stochastic_gbm_paths",
+      "category": "stochastic",
+      "difficulty": "medium",
+      "prompt": "Simulate 20 geometric Brownian motion stock price paths with S0 100, drift 0.05, volatility 0.2, T 1 year, and 252 time steps. Plot several paths and print the mean and standard deviation of final prices."
+    },
+    {
+      "id": "linear_svd_compression",
+      "category": "linear_algebra",
+      "difficulty": "medium",
+      "prompt": "Create a synthetic 40 by 40 matrix image from sine and cosine patterns, compute a rank-5 SVD approximation, display original and reconstructed matrices with imagesc, and print the relative Frobenius reconstruction error."
+    }
+  ]
+}

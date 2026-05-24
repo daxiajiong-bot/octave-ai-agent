@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "id": "numerical_newton_system",
+      "category": "numerical_methods",
+      "difficulty": "hard",
+      "prompt": "Solve the nonlinear system x^2 + y^2 = 4 and exp(x) + y = 1 using Newton's method from initial guess [-1; 1]. Print iterations and final residual norm."
+    },
+    {
+      "id": "optimization_gradient_descent",
+      "category": "optimization",
+      "difficulty": "medium",
+      "prompt": "Minimize f(x,y) = (x-2)^2 + 3*(y+1)^2 using gradient descent from [5; 5]. Plot objective value versus iteration and print final point and objective value."
+    },
+    {
+      "id": "control_pid_first_order",
+      "category": "control",
+      "difficulty": "medium",
+      "prompt": "Simulate PID control of a first-order plant dx/dt = (-x + u)/2 tracking a unit step for 20 seconds with gains Kp 2, Ki 0.5, Kd 0.1. Plot output and control input and print final tracking error."
+    },
+    {
+      "id": "control_discrete_kalman",
+      "category": "control",
+      "difficulty": "hard",
+      "prompt": "Simulate a scalar discrete Kalman filter estimating a constant velocity position model for 100 steps with noisy position measurements. Plot true position, measurement, and estimate, and print final estimation error."
+    },
+    {
+      "id": "image_diffusion_grid",
+      "category": "pde_discretized",
+      "difficulty": "hard",
+      "prompt": "Simulate diffusion on a 30 by 30 grid for 100 time steps with a hot spot at the center and zero boundary conditions using explicit finite differences. Display the final heat map and print total heat remaining."
+    }
+  ]
+}

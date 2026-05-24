@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "description": "Thesis 40-task evaluation chunk 2/8.",
+  "tasks": [
+    {
+      "id": "ode_logistic_growth",
+      "category": "ode",
+      "difficulty": "easy",
+      "prompt": "Simulate logistic population growth with r 0.6, carrying capacity 500, initial population 20, over 0 to 20. Plot population and print the final population."
+    },
+    {
+      "id": "ode_driven_oscillator",
+      "category": "ode",
+      "difficulty": "medium",
+      "prompt": "Simulate a forced damped oscillator with m 1, c 0.3, k 2, forcing amplitude 1.5 and frequency 1.2 rad/s, initial state zero, over 0 to 40 seconds. Plot displacement and print maximum absolute displacement."
+    },
+    {
+      "id": "ode_heat_equation_1d",
+      "category": "pde_discretized",
+      "difficulty": "hard",
+      "prompt": "Solve a 1D heat equation using an explicit finite difference method on x in [0,1] with 41 grid points, alpha 0.01, zero boundary conditions, initial condition sin(pi*x), for t up to 0.2. Plot the final temperature profile and print the maximum final temperature."
+    },
+    {
+      "id": "monte_carlo_pi",
+      "category": "stochastic",
+      "difficulty": "easy",
+      "prompt": "Estimate pi using Monte Carlo sampling with 20000 random points in the unit square. Plot the sampled points colored by inside/outside the quarter circle and print the estimated pi value."
+    },
+    {
+      "id": "queue_mm1",
+      "category": "stochastic",
+      "difficulty": "medium",
+      "prompt": "Simulate an M/M/1 queue with arrival rate 0.8, service rate 1.2, and 1000 customers using exponential random variables generated from rand. Print mean waiting time and plot waiting time by customer index."
+    }
+  ]
+}

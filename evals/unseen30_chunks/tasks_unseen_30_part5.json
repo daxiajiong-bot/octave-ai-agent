@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "description": "Unseen 30-task evaluation chunk 5 of 6.",
+  "tasks": [
+    {
+      "id": "unseen_numerical_bisection_root",
+      "category": "numerical_methods",
+      "difficulty": "easy",
+      "prompt": "Use the bisection method to find a root of f(x)=cos(x)-x on [0,1] with tolerance 1e-8. Plot absolute interval width by iteration and print the estimated root and number of iterations."
+    },
+    {
+      "id": "unseen_numerical_adaptive_simpson",
+      "category": "numerical_methods",
+      "difficulty": "hard",
+      "prompt": "Implement a simple recursive adaptive Simpson integration method to approximate integral of exp(-x^2) from 0 to 2 with tolerance 1e-6. Print the integral estimate and the number of function evaluations."
+    },
+    {
+      "id": "unseen_numerical_finite_difference_derivative",
+      "category": "numerical_methods",
+      "difficulty": "easy",
+      "prompt": "Estimate the derivative of f(x)=sin(x) at x=1 using forward, backward, and central finite differences for h values logspace(-1,-8,8). Plot absolute error versus h on log-log axes and print the minimum central difference error."
+    },
+    {
+      "id": "unseen_numerical_rk2_vs_euler",
+      "category": "numerical_methods",
+      "difficulty": "medium",
+      "prompt": "Compare explicit Euler and second-order Runge-Kutta methods for y'=-2*y+sin(t), y(0)=1, on t in [0,5] with step size 0.05. Plot both numerical solutions and print the final absolute difference between them."
+    },
+    {
+      "id": "unseen_optimization_golden_section",
+      "category": "optimization",
+      "difficulty": "medium",
+      "prompt": "Use golden-section search to minimize f(x)=(x-1.7)^2 + 0.2*sin(5*x) on interval [-1,4] until interval length is below 1e-5. Plot f over the interval, mark the minimizer, and print the estimated minimizer and function value."
+    }
+  ]
+}

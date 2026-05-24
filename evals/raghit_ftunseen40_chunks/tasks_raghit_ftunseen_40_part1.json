@@ -1,0 +1,89 @@
+{
+  "tasks": [
+    {
+      "id": "raghit40_ode_lorenz_projection",
+      "title": "Lorenz system projection",
+      "difficulty": "hard",
+      "category": "ode",
+      "prompt": "模拟Lorenz系统，绘制x-y相图和x随时间变化曲线，并输出最终状态。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "ode",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_ode_predator_prey_phase",
+      "title": "Predator prey phase portrait",
+      "difficulty": "medium",
+      "category": "ode",
+      "prompt": "求解捕食者-猎物模型，画出两个种群随时间变化和相平面轨迹。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "ode",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_ode_sir_peak_time",
+      "title": "SIR peak infection time",
+      "difficulty": "medium",
+      "category": "ode",
+      "prompt": "实现SIR传染病模型，计算感染人数峰值和出现时间，并画出S、I、R曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "ode",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_ode_projectile_drag",
+      "title": "Projectile with quadratic drag",
+      "difficulty": "medium",
+      "category": "ode",
+      "prompt": "模拟带二次空气阻力的抛体运动，绘制轨迹并输出最大高度和落地距离。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "ode",
+        "medium",
+        "raghit",
+        "ft_unseen"
+      ]
+    },
+    {
+      "id": "raghit40_pde_heat_mixed_bc",
+      "title": "Heat equation mixed boundary",
+      "difficulty": "hard",
+      "category": "pde",
+      "prompt": "用显式差分求解一维热传导方程，左端固定温度，右端绝热，画出多个时刻的温度曲线。",
+      "expected_outputs": [
+        "Octave code runs successfully",
+        "figure or numeric output is produced"
+      ],
+      "tags": [
+        "pde",
+        "hard",
+        "raghit",
+        "ft_unseen"
+      ]
+    }
+  ]
+}

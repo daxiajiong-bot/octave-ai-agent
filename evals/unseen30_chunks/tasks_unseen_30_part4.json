@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "description": "Unseen 30-task evaluation chunk 4 of 6.",
+  "tasks": [
+    {
+      "id": "unseen_signal_window_leakage",
+      "category": "signal",
+      "difficulty": "medium",
+      "prompt": "Compare spectral leakage for a 23.5 Hz sine wave sampled at 256 Hz with 256 samples. Compute FFT magnitudes using a rectangular window and a Hann window implemented manually. Plot both spectra and print the peak bin frequencies."
+    },
+    {
+      "id": "unseen_linear_qr_least_squares",
+      "category": "linear_algebra",
+      "difficulty": "medium",
+      "prompt": "Create an overdetermined least squares problem with A having 80 rows and 4 columns: columns are 1, x, x^2, x^3 for x from -1 to 1, and b = sin(pi*x) plus small noise. Solve using QR decomposition, plot data and fitted curve, and print the coefficient vector."
+    },
+    {
+      "id": "unseen_linear_conjugate_gradient",
+      "category": "linear_algebra",
+      "difficulty": "hard",
+      "prompt": "Solve a symmetric positive definite linear system Ax=b using a manually implemented conjugate gradient method. Let A be the 80 by 80 tridiagonal matrix with 2 on the diagonal and -1 on off-diagonals, b all ones. Plot residual norm by iteration and print the final residual norm and iteration count."
+    },
+    {
+      "id": "unseen_linear_power_iteration_shift",
+      "category": "linear_algebra",
+      "difficulty": "medium",
+      "prompt": "Estimate the dominant eigenvalue of a 50 by 50 symmetric matrix A = Q*diag(linspace(1,10,50))*Q' where Q is obtained from qr(randn(50)). Use power iteration for 80 iterations, plot eigenvalue estimate versus iteration, and print the final estimate."
+    },
+    {
+      "id": "unseen_linear_pca_manual_covariance",
+      "category": "linear_algebra",
+      "difficulty": "medium",
+      "prompt": "Generate 300 two-dimensional data points from a correlated Gaussian cloud using randn and a fixed 2 by 2 transform matrix. Compute the covariance matrix manually, find eigenvectors, project data onto the first principal component, plot the points and first component direction, and print the explained variance ratio."
+    }
+  ]
+}

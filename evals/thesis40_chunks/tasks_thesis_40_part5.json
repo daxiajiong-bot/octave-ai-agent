@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "description": "Thesis 40-task evaluation chunk 5/8.",
+  "tasks": [
+    {
+      "id": "numerical_newton_system",
+      "category": "numerical_methods",
+      "difficulty": "hard",
+      "prompt": "Solve the nonlinear system x^2 + y^2 = 4 and exp(x) + y = 1 using Newton's method from initial guess [-1; 1]. Print iterations and final residual norm."
+    },
+    {
+      "id": "optimization_gradient_descent",
+      "category": "optimization",
+      "difficulty": "medium",
+      "prompt": "Minimize f(x,y) = (x-2)^2 + 3*(y+1)^2 using gradient descent from [5; 5]. Plot objective value versus iteration and print final point and objective value."
+    },
+    {
+      "id": "optimization_projectile_range",
+      "category": "optimization",
+      "difficulty": "medium",
+      "prompt": "Search launch angles from 5 to 85 degrees for a projectile with initial speed 50 m/s and gravity 9.81 to maximize range without air resistance. Plot range versus angle and print the best angle and range."
+    },
+    {
+      "id": "control_pid_first_order",
+      "category": "control",
+      "difficulty": "medium",
+      "prompt": "Simulate PID control of a first-order plant dx/dt = (-x + u)/2 tracking a unit step for 20 seconds with gains Kp 2, Ki 0.5, Kd 0.1. Plot output and control input and print final tracking error."
+    },
+    {
+      "id": "control_discrete_kalman",
+      "category": "control",
+      "difficulty": "hard",
+      "prompt": "Simulate a scalar discrete Kalman filter estimating a constant velocity position model for 100 steps with noisy position measurements. Plot true position, measurement, and estimate, and print final estimation error."
+    }
+  ]
+}
